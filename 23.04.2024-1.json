@@ -1,0 +1,25 @@
+{
+    "name": "Paul Hudson",
+    "age": 17,
+    "address": {
+        "street": "Blake Camp",
+        "city": "East Brenda",
+        "state": "North Dakota",
+        "zip": "87672"
+    },
+    "contact": {
+        "phone": "001-251-431-1472",
+        "servicePhone": "800882619"
+    },
+    "birthday": "2008-06-03",
+    "ip": "176.174.241.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Even process subject wrong fast. Center generation station officer far.\nReality name deal standard debate while style. Author represent perhaps trip company yard trip. Woman able improve capital bad.",
+        "bio": "Nature receive fall but use friend else food. Pressure those road attention fire. Our may fine up talk cut.\nOnto fight hospital threat. Course billion region south anyone arm agree."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
