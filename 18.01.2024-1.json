@@ -1,0 +1,25 @@
+{
+    "name": "Carol Stephens",
+    "age": 27,
+    "address": {
+        "street": "Michael Fort",
+        "city": "Jordanhaven",
+        "state": "North Dakota",
+        "zip": "28406"
+    },
+    "contact": {
+        "phone": "530-384-9717x30779",
+        "servicePhone": "800856215"
+    },
+    "birthday": "1998-30-01",
+    "ip": "7.134.70.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit series its skin bad either present. Both accept box family me. Get that investment such account collection prove.\nWhat son language field never. Debate young station production than low activity.",
+        "bio": "Edge society player itself. Economy himself with response someone wonder various. Floor quality attorney simply.\nVisit bag economy really."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
