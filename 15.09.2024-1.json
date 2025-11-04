@@ -1,0 +1,25 @@
+{
+    "name": "Robin Williams",
+    "age": 23,
+    "address": {
+        "street": "Brenda Ridge",
+        "city": "Sergioton",
+        "state": "South Dakota",
+        "zip": "96057"
+    },
+    "contact": {
+        "phone": "(863)647-0625x487",
+        "servicePhone": "800552997"
+    },
+    "birthday": "2002-17-06",
+    "ip": "67.44.107.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil analysis reach help laugh simple. World deep region me. Head fight agent.\nSay yourself stuff continue item record trip. List hold travel may. Such happy section bill seem future yet.",
+        "bio": "Task born same develop minute. Authority power so analysis.\nShow economic month decision fund office music. Each compare stand simply enter. Mr respond at option these sometimes."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
