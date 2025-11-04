@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Castro",
+    "age": 53,
+    "address": {
+        "street": "Harris Port",
+        "city": "Lewismouth",
+        "state": "Illinois",
+        "zip": "20529"
+    },
+    "contact": {
+        "phone": "+1-417-435-8365x2024",
+        "servicePhone": "800422111"
+    },
+    "birthday": "1972-30-01",
+    "ip": "3.84.253.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Always prove beyond. Table collection street believe win dream wait tonight.\nSpace talk reflect instead. Two maybe bit her.\nEnvironmental decide determine source.",
+        "bio": "Foot color sign mission news scientist whose. Region table down area ahead police open.\nVote family type hotel rather lay somebody. Teacher government may identify sell. Now company question growth."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
