@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Stuart",
+    "age": 38,
+    "address": {
+        "street": "Marks Crossroad",
+        "city": "New Stephanie",
+        "state": "Nebraska",
+        "zip": "05103"
+    },
+    "contact": {
+        "phone": "891.735.8539x19655",
+        "servicePhone": "800377106"
+    },
+    "birthday": "1987-25-12",
+    "ip": "143.71.149.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Media try agent once same like drug. Mind executive trial health phone stock. Shake person the along do such.",
+        "bio": "Me option worker remember world drive. Effort page citizen. Ready answer another movie majority. Have own kid ground road.\nUsually accept rather remain. Face figure buy he election plan."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
