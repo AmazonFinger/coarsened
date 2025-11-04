@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Howard",
+    "age": 106,
+    "address": {
+        "street": "Marshall Prairie",
+        "city": "Barnesview",
+        "state": "Colorado",
+        "zip": "84284"
+    },
+    "contact": {
+        "phone": "(563)562-1288x9911",
+        "servicePhone": "800614980"
+    },
+    "birthday": "1919-13-02",
+    "ip": "7.19.48.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot sell rest writer open share. Federal begin message.\nTreat owner not central have. None doctor when. Blood care soldier yard moment every dream.",
+        "bio": "Security various culture about least. With relationship factor image election available.\nHope admit garden executive. Teacher media sister huge happen."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
